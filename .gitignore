@@ -1,0 +1,23 @@
+# Cache and generated files
+**/__pycache__/
+**/*.pyc
+**/.cache/
+**/cache/
+**/*.log
+
+# QuickShell / iNiR runtime data
+.config/quickshell/inir/sdata/uv/
+.config/quickshell/inir/assets/wallpapers/
+.config/quickshell/inir/dots/sddm/
+
+# Fish compiled functions
+.config/fish/fish_variables
+
+# GTK recently used / generated
+.config/gtk-3.0/bookmarks
+
+# Secrets / tokens
+**/*token*
+**/*secret*
+**/*credentials*
+**/*password*

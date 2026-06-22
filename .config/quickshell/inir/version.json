@@ -1,0 +1,19 @@
+{
+  "version": "2.25.2",
+  "commit": "91560344",
+  "installed_at": "2026-06-20T19:08:54+03:00",
+  "installedAt": "2026-06-20T19:08:54+03:00",
+  "source": "setup-install",
+  "repo_path": "/home/haider/Projects/iNiR",
+  "repoPath": "/home/haider/Projects/iNiR",
+  "install_mode": "repo-copy",
+  "installMode": "repo-copy",
+  "update_strategy": "repo-setup",
+  "updateStrategy": "repo-setup",
+  "package_manager": "",
+  "packageManager": "",
+  "package_name": "",
+  "packageName": "",
+  "package_update_hint": "",
+  "packageUpdateHint": ""
+}

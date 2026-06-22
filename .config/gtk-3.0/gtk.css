@@ -1,0 +1,124 @@
+/*
+ * GTK Colors - Generated with iNiR theming
+ * This file is overwritten when you change wallpaper
+ */
+
+@define-color accent_color #AACAE9;
+@define-color accent_fg_color #22435C;
+@define-color accent_bg_color #AACAE9;
+
+@define-color window_bg_color #0C0E11;
+@define-color window_fg_color #E0E6EE;
+
+@define-color headerbar_bg_color #0C0E11;
+@define-color headerbar_fg_color #E0E6EE;
+
+@define-color popover_bg_color #151A1F;
+@define-color popover_fg_color #A6ACB3;
+
+@define-color view_bg_color #0C0E11;
+@define-color view_fg_color #E0E6EE;
+
+@define-color card_bg_color #101418;
+@define-color card_fg_color #A6ACB3;
+
+@define-color sidebar_bg_color #0C0E11;
+@define-color sidebar_fg_color #E0E6EE;
+@define-color sidebar_border_color #0C0E11;
+@define-color sidebar_backdrop_color #0C0E11;
+
+headerbar {
+    background-color: #0C0E11 !important;
+    box-shadow: none !important;
+    border-bottom: none !important;
+}
+
+headerbar separator {
+    background-color: transparent !important;
+}
+
+.nautilus-window .sidebar,
+.nautilus-window sidebar,
+placessidebar,
+placessidebar list {
+    background-color: #0C0E11 !important;
+    color: #E0E6EE !important;
+    border-right: none !important;
+}
+
+placessidebar row {
+    background-color: transparent !important;
+    color: #E0E6EE !important;
+}
+
+placessidebar row:hover {
+    background-color: #272F37 !important;
+}
+
+placessidebar row:selected,
+placessidebar row:selected:hover {
+    background-color: #353F48 !important;
+    color: #E0E6EE !important;
+}
+
+placessidebar image {
+    color: inherit !important;
+}
+
+.view {
+    background-color: #0C0E11 !important;
+}
+
+separator.sidebar {
+    background-color: transparent !important;
+    min-width: 0;
+}
+
+/* Context menus and popovers */
+popover,
+popover.background {
+    background-color: #151A1F !important;
+    color: #A6ACB3 !important;
+}
+
+menu,
+.context-menu,
+.popup {
+    background-color: #151A1F !important;
+    color: #A6ACB3 !important;
+}
+
+menuitem {
+    color: #A6ACB3 !important;
+}
+
+menuitem:hover,
+menuitem:selected {
+    background-color: #272F37 !important;
+}
+
+menuitem:active,
+menuitem:selected:active {
+    background-color: #353F48 !important;
+    color: #E0E6EE !important;
+}
+
+button:hover {
+    background-color: #272F37 !important;
+}
+
+button:active {
+    background-color: #353F48 !important;
+    color: #E0E6EE !important;
+}
+
+entry:focus,
+textview:focus,
+spinbutton:focus {
+    border-color: alpha(#AACAE9, 0.60) !important;
+    box-shadow: 0 0 0 1px alpha(#AACAE9, 0.25) inset !important;
+}
+
+menu separator {
+    background-color: alpha(#A6ACB3, 0.12) !important;
+}
